@@ -1,0 +1,25 @@
+# Secrets — never commit
+.env
+
+# Virtual environment
+.venv/
+
+# Model weights (large binary — download via download_model.py)
+model/best_model.keras
+model/*.keras
+model/*.h5
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
